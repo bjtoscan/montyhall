@@ -1,0 +1,20 @@
+Package: montyhall
+Title: Simulates the Monty Hall Problem as a Game and Displays Results
+Version: 0.0.0.9000
+Authors@R: 
+    person("Brandon", "Toscano", , "bjtoscan@gmail.com", role = c("aut", "cre"))
+Description: The Monty Hall Problem is a famous game from a gameshow in which 
+a host directs a contestant to pick one of three doors, where two doors contain
+a goat and the third contains a car. After selecting a door, the host opens a
+door that he knows has a goat behind it. The contestant is prompted to decide
+whether or not to change their decision between the remaining two doors before
+the host reveals the door with the car. This package serves to replicate that
+game. Furthermore, it allows for someone to run the game many times and display
+the results of those games in a table.
+Depends:
+    dplyr
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
